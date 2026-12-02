@@ -1,5 +1,9 @@
 # CurrencyX — Real-Time Currency Converter
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://currencyx-converter.netlify.app)
+
+🔗 **Live Website:** [https://currencyx-converter.netlify.app](https://currencyx-converter.netlify.app)
+
 A modern, responsive Currency Converter web application built with **React**, **TypeScript**, and **Tailwind CSS**, powered by live rates from the **ExchangeRate API**.
 
 ---
